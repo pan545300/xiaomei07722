@@ -1,0 +1,433 @@
+mixed-port: 7890
+socks-port: 7891
+redir-port: 7892
+allow-lan: false
+mode: rule
+log-level: info
+ipv6: false
+tcp-concurrent: true
+find-process-mode: strict
+unified-delay: false
+global-client-fingerprint: chrome
+external-controller: 127.0.0.1:7892
+secret: "123456"
+
+# 代理提供者（如果需要的话）
+proxy-providers:
+
+# 节点配置
+proxies:
+
+  - {name: CFnat, server: 127.0.0.1, port: 1234, type: vless, uuid: 519c66cf-c122-43d5-9a93-644284af224b, tls: true, tfo: false, skip-cert-verify: true, servername: xiaoxiaoli.xiaomei07722.workers.dev, client-fingerprint: random, network: ws, ws-opts: {path: "/?ed=2560", headers: {Host: xiaoxiaoli.xiaomei07722.workers.dev}}}
+  - {name: 家宽-443-01, server: 108.162.198.43, port: 2052, type: vless, uuid: 519c66cf-c122-43d5-9a93-644284af224b, tls: false, tfo: false, skip-cert-verify: true, network: ws, ws-opts: {path: "/?ed=2560", headers: {Host: xiaoxiaoli.xiaomei07722.workers.dev}}}
+  - {name: 网通-443-02, server: 172.64.147.117, port: 2082, type: vless, uuid: 519c66cf-c122-43d5-9a93-644284af224b, tls: false, tfo: false, skip-cert-verify: true, network: ws, ws-opts: {path: "/?ed=2560", headers: {Host: xiaoxiaoli.xiaomei07722.workers.dev}}}
+  - {name: 广电-443-04, server: 104.18.40.126, port: 8080, type: vless, uuid: 519c66cf-c122-43d5-9a93-644284af224b, tls: false, tfo: false, skip-cert-verify: true, network: ws, ws-opts: {path: "/?ed=2560", headers: {Host: xiaoxiaoli.xiaomei07722.workers.dev}}}
+  - {name: 长城-443-06, server: 198.41.223.199, port: 2052, type: vless, uuid: 519c66cf-c122-43d5-9a93-644284af224b, tls: false, tfo: false, skip-cert-verify: true, network: ws, ws-opts: {path: "/?ed=2560", headers: {Host: xiaoxiaoli.xiaomei07722.workers.dev}}}
+  - {name: 铁通-443-07, server: 173.245.58.144, port: 8080, type: vless, uuid: 519c66cf-c122-43d5-9a93-644284af224b, tls: false, tfo: false, skip-cert-verify: true, network: ws, ws-opts: {path: "/?ed=2560", headers: {Host: xiaoxiaoli.xiaomei07722.workers.dev}}}
+  - {name: 吉通-443-08, server: 8.35.211.142, port: 2082, type: vless, uuid: 519c66cf-c122-43d5-9a93-644284af224b, tls: false, tfo: false, skip-cert-verify: true, network: ws, ws-opts: {path: "/?ed=2560", headers: {Host: xiaoxiaoli.xiaomei07722.workers.dev}}}
+  - {name: 卫通-443-09, server: 8.39.125.126, port: 2082, type: vless, uuid: 519c66cf-c122-43d5-9a93-644284af224b, tls: false, tfo: false, skip-cert-verify: true, network: ws, ws-opts: {path: "/?ed=2560", headers: {Host: xiaoxiaoli.xiaomei07722.workers.dev}}}
+  - {name: 移动-443-10, server: 104.26.4.19, port: 2052, type: vless, uuid: 519c66cf-c122-43d5-9a93-644284af224b, tls: false, tfo: false, skip-cert-verify: true, network: ws, ws-opts: {path: "/?ed=2560", headers: {Host: xiaoxiaoli.xiaomei07722.workers.dev}}}
+  - {name: 电信-443-11, server: 172.67.69.44, port: 2095, type: vless, uuid: 519c66cf-c122-43d5-9a93-644284af224b, tls: false, tfo: false, skip-cert-verify: true, network: ws, ws-opts: {path: "/?ed=2560", headers: {Host: xiaoxiaoli.xiaomei07722.workers.dev}}}
+  - {name: 联通-443-12, server: 162.159.152.205, port: 8080, type: vless, uuid: 519c66cf-c122-43d5-9a93-644284af224b, tls: false, tfo: false, skip-cert-verify: true, network: ws, ws-opts: {path: "/?ed=2560", headers: {Host: xiaoxiaoli.xiaomei07722.workers.dev}}}
+  - {name: 电信-443-13, server: 104.19.32.96, port: 2095, type: vless, uuid: 519c66cf-c122-43d5-9a93-644284af224b, tls: false, tfo: false, skip-cert-verify: true, network: ws, ws-opts: {path: "/?ed=2560", headers: {Host: xiaoxiaoli.xiaomei07722.workers.dev}}}
+  - {name: 电信-443-14, server: 104.19.63.209, port: 8080, type: vless, uuid: 519c66cf-c122-43d5-9a93-644284af224b, tls: false, tfo: false, skip-cert-verify: true, network: ws, ws-opts: {path: "/?ed=2560", headers: {Host: xiaoxiaoli.xiaomei07722.workers.dev}}} 
+  
+
+# 代理组配置
+proxy-groups:
+ 
+  # 全球服务站
+  - name: "全球站点"
+    type: select
+    icon: https://raw.githubusercontent.com/Vbaethon/HOMOMIX/main/Icon/Color/Large/Network_2.png
+    include-all: true
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+    proxies:
+      - "自动选择"
+      - 家宽-443-01
+      - 网通-443-02
+      - 广电-443-04   
+      - 长城-443-06
+      - 铁通-443-07
+      - 吉通-443-08
+      - 卫通-443-09
+      - 移动-443-10
+      - 电信-443-11
+      - 联通-443-12
+      - 电信-443-13
+      - 电信-443-14
+      - DIRECT
+    
+  - name: Google
+    type: select
+    icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/Google.png
+    include-all: true
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+    proxies:
+
+      - "自动选择"
+      - 家宽-443-01
+      - 网通-443-02
+      - 广电-443-04   
+      - 长城-443-06
+      - 铁通-443-07
+      - 吉通-443-08
+      - 卫通-443-09
+      - 移动-443-10
+      - 电信-443-11
+      - 联通-443-12
+      - 电信-443-13
+      - 电信-443-14
+      - DIRECT
+  
+  - name: "油管媒体"
+    type: select
+    icon: https://gh-proxy.com/https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/YouTube.png
+    include-all: true
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+    proxies:
+      - "自动选择"
+      - 家宽-443-01
+      - 网通-443-02
+      - 广电-443-04   
+      - 长城-443-06
+      - 铁通-443-07
+      - 吉通-443-08
+      - 卫通-443-09
+      - 移动-443-10
+      - 电信-443-11
+      - 联通-443-12
+      - 电信-443-13
+      - 电信-443-14
+      - DIRECT
+      
+
+
+  - name: "国产飞机"
+    type: url-test
+    icon: 'https://testingcf.jsdelivr.net/gh/Orz-3/mini@master/Color/Telegram.png'
+    include-all: true
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+    proxies:
+      - "自动选择"
+      - 家宽-443-01
+      - 网通-443-02
+      - 广电-443-04   
+      - 长城-443-06
+      - 铁通-443-07
+      - 吉通-443-08
+      - 卫通-443-09
+      - 移动-443-10
+      - 电信-443-11
+      - 联通-443-12
+      - 电信-443-13
+      - 电信-443-14
+      - DIRECT
+  
+
+  # 国内直连组
+  - name: "国内网站"
+    type: select
+    icon: https://raw.githubusercontent.com/Koolson/Qure/refs/heads/master/IconSet/Color/China.png
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+    proxies:
+      - "自动选择"
+      - 家宽-443-01
+      - 网通-443-02
+      - 广电-443-04   
+      - 长城-443-06
+      - 铁通-443-07
+      - 吉通-443-08
+      - 卫通-443-09
+      - 移动-443-10
+      - 电信-443-11
+      - 联通-443-12
+      - 电信-443-13
+      - 电信-443-14
+      - DIRECT
+
+  # 国外代理组
+  - name: "国外网站"
+    type: select
+    icon: https://raw.githubusercontent.com/Koolson/Qure/refs/heads/master/IconSet/Color/Global.png
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+    proxies:
+      - "自动选择"
+      - 家宽-443-01
+      - 网通-443-02
+      - 广电-443-04   
+      - 长城-443-06
+      - 铁通-443-07
+      - 吉通-443-08
+      - 卫通-443-09
+      - 移动-443-10
+      - 电信-443-11
+      - 联通-443-12
+      - 电信-443-13
+      - 电信-443-14
+      - DIRECT
+
+  - name: "自动选择"
+    type: url-test
+    icon: >-
+          https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Auto.png
+    url: "http://www.gstatic.com/generate_204"
+    interval: 300
+    tolerance: 50
+    proxies:
+      
+      - 家宽-443-01
+      - 网通-443-02
+      - 广电-443-04   
+      - 长城-443-06
+      - 铁通-443-07
+      - 吉通-443-08
+      - 卫通-443-09
+      - 移动-443-10
+      - 电信-443-11
+      - 联通-443-12
+      - 电信-443-13
+      - 电信-443-14
+      - DIRECT
+
+  - name: "手动选择"
+    type: select
+    icon: >-
+         https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Proxy.png
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50     
+    proxies:
+      - "自动选择"
+      - 家宽-443-01
+      - 网通-443-02
+      - 广电-443-04   
+      - 长城-443-06
+      - 铁通-443-07
+      - 吉通-443-08
+      - 卫通-443-09
+      - 移动-443-10
+      - 电信-443-11
+      - 联通-443-12
+      - 电信-443-13
+      - 电信-443-14
+      - DIRECT
+
+  - name: "国外媒体"
+    type: select
+    icon: >-
+     https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/ForeignMedia.png
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+    proxies:
+      - "自动选择"
+      - 家宽-443-01
+      - 网通-443-02
+      - 广电-443-04   
+      - 长城-443-06
+      - 铁通-443-07
+      - 吉通-443-08
+      - 卫通-443-09
+      - 移动-443-10
+      - 电信-443-11
+      - 联通-443-12
+      - 电信-443-13
+      - 电信-443-14
+      - DIRECT
+  
+  - name: "广告拦截"
+    type: select
+    icon: >-
+      https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/AdBlack.png
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+    proxies:
+      - "自动选择"
+      - 家宽-443-01
+      - 网通-443-02
+      - 广电-443-04   
+      - 长城-443-06
+      - 铁通-443-07
+      - 吉通-443-08
+      - 卫通-443-09
+      - 移动-443-10
+      - 电信-443-11
+      - 联通-443-12
+      - 电信-443-13
+      - 电信-443-14
+      - DIRECT
+
+
+
+# 使用规则集进行国内分流
+rule-providers:
+# 国内直连规则集      
+  domestic:
+    type: http
+    behavior: domain
+    url: "https://cdn.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/direct.txt"
+    path: ./ruleset/domestic.yaml
+    interval: 86400
+
+# 国外代理规则集
+  proxy:
+    type: http
+    behavior: domain
+    url: "https://cdn.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/proxy.txt"
+    path: ./ruleset/proxy.yaml
+    interval: 86400
+    
+  Telegram:
+    type: http
+    behavior: domain
+    url: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Telegram.yaml
+    path: ./rules/Telegram.yaml,
+    interval: 86400
+  
+  google:
+    type: http
+    behavior: domain
+    url: "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geoip/google.yaml"
+    path: ./ruleset/google.yaml
+    interval: 86400
+  
+
+  google_domain:
+    type: http
+    behavior: domain
+    url: "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/google.yaml"
+    path: ./ruleset/google.yaml
+    interval: 86400
+  
+  YouTube:
+    type: http
+    behavior: domain
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/YouTube.yaml
+    path: ./ruleset/youtube-domain.yaml
+    interval: 604800
+
+  weixin:
+    type: http
+    behavior: domain
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Wechat.yaml
+    path: ./ruleset/weixin.yaml
+    interval: 86400
+
+  Kuaishou:
+    type: http
+    behavior: domain
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Kuaishou.yaml
+    path: ./ruleset/weixin.yaml
+    interval: 86400
+  
+  xiaohongshu:
+    type: http
+    behavior: domain
+    url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/Clash/XiaoHongShu/XiaoHongShu.yaml
+    path: ./ruleset/xiaohongshu.yaml
+    interval: 86400
+
+  Pinduoduo:
+    type: http
+    behavior: domain
+    url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/Clash/Pinduoduo/Pinduoduo.yaml
+    path: ./ruleset/Pinduoduo.yaml
+    interval: 86400
+
+  Tencent:
+    type: http
+    behavior: domain
+    url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/Clash/Tencent/Tencent.yaml
+    path: ./ruleset/Tencent.yaml
+    interval: 86400
+
+  BanAD:
+    type: http
+    behavior: domain
+    url: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/reject.txt
+    path: ./ruleset/BanAD.yaml
+    interval: 86400
+
+
+
+
+
+
+# 国内广告屏蔽
+  reject:
+    type: http
+    behavior: domain
+    url: "https://cdn.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/reject.txt"
+    path: ./ruleset/reject.yaml
+    interval: 86400
+
+    
+
+# 规则配置
+rules:
+  # 本地网络直连
+  - PROCESS-NAME,subs-check.exe,DIRECT
+  - PROCESS-NAME,subs-check,DIRECT
+  - DOMAIN-SUFFIX,local,DIRECT
+  - IP-CIDR,127.0.0.0/8,DIRECT
+  - IP-CIDR,172.16.0.0/12,DIRECT
+  - IP-CIDR,192.168.0.0/16,DIRECT
+  - IP-CIDR,10.0.0.0/8,DIRECT
+  # ========== 本地网络和局域网 ==========
+  - IP-CIDR,100.64.0.0/10,DIRECT
+  - IP-CIDR,224.0.0.0/4,DIRECT
+  - IP-CIDR,169.254.0.0/16,DIRECT
+  - IP-CIDR,fe80::/10,DIRECT
+
+  # 广告屏蔽
+  - DOMAIN-KEYWORD,ad,REJECT
+  - DOMAIN-SUFFIX,doubleclick.net,REJECT
+  - DOMAIN-SUFFIX,googleadservices.com,REJECT
+  - DOMAIN-SUFFIX,BanAD.广告拦截,REJECT
+
+  # 国内网站直连
+  - DOMAIN-SUFFIX,baidu.com,DIRECT
+  - DOMAIN-SUFFIX,taobao.com,DIRECT
+  - DOMAIN-SUFFIX,qq.com,DIRECT
+  - DOMAIN-SUFFIX,weibo.com,DIRECT
+  - DOMAIN-SUFFIX,zhihu.com,DIRECT
+  - DOMAIN-SUFFIX,bilibili.com,DIRECT
+  - DOMAIN-SUFFIX,alipay.com,DIRECT
+  - DOMAIN-SUFFIX,wechat.com,DIRECT
+  - DOMAIN-SUFFIX,kuaishou.com,DIRECT
+  - DOMAIN-SUFFIX,weixin/com,DIRECT
+  - DOMAIN-SUFFIX,xiaohongshu,DIRECT
+  - DOMAIN-SUFFIX,Pinduoduo,DIRECT
+  # 流媒体代理
+  - DOMAIN-SUFFIX,netflix.com,国外媒体
+  - DOMAIN-SUFFIX,youtube.com,国外媒体
+  - DOMAIN-SUFFIX,disney.com,国外媒体
+
+  # 国外网站代理
+  - DOMAIN-SUFFIX,google.com,自动选择
+  - DOMAIN-SUFFIX,github.com,自动选择
+  - DOMAIN-SUFFIX,twitter.com,自动选择
+  - DOMAIN-SUFFIX,全球.com,DIRECT
+
+  # GeoIP 分流
+  - GEOIP,CN,DIRECT
+  - GEOIP,PRIVATE,DIRECT
+
+  # 最终规则
+
+  - MATCH,自动选择
+  - MATCH,手动选择
