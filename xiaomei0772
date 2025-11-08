@@ -1,0 +1,562 @@
+mixed-port: 7890
+socks-port: 7891
+redir-port: 7892
+allow-lan: false
+mode: rule
+log-level: info
+ipv6: false
+tcp-concurrent: true
+find-process-mode: strict
+unified-delay: false
+global-client-fingerprint: chrome
+external-controller: 127.0.0.1:7892
+secret: "123456"
+proxies:
+
+  - { name: '🇭🇰 香港HKT2区|深港LPLE电信优化x5', type: ss, server: lepl02.hgfast.cloud, port: 48481, cipher: aes-128-gcm, password: ee886ed9-268d-4ed6-9803-829fd5b6ddcb, udp: true }
+  - {name: 移动-443-WS-TLS-1, server: 104.16.15.180, port: 443, client-fingerprint: chrome, type: vless, uuid: 0066876a-1fde-455c-a67c-9616acd040e0, tls: true, servername: pan07722.pages.dev, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: pan07722.pages.dev}}}
+  - {name: 移动-443-WS-TLS-2, server: 104.16.14.174, port: 443, client-fingerprint: chrome, type: vless, uuid: 0066876a-1fde-455c-a67c-9616acd040e0, tls: true, servername: pan07722.pages.dev, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: pan07722.pages.dev}}}
+  - {name: 移动-443-WS-TLS-3, server: 104.19.173.175, port: 443, client-fingerprint: chrome, type: vless, uuid: 0066876a-1fde-455c-a67c-9616acd040e0, tls: true, servername: pan07722.pages.dev, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: pan07722.pages.dev}}}
+  - {name: 移动-443-WS-TLS-4, server: 104.17.254.7, port: 443, client-fingerprint: chrome, type: vless, uuid: 0066876a-1fde-455c-a67c-9616acd040e0, tls: true, servername: pan07722.pages.dev, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: pan07722.pages.dev}}}
+  - {name: 移动-443-WS-TLS-5, server: 172.67.79.243, port: 443, client-fingerprint: chrome, type: vless, uuid: 0066876a-1fde-455c-a67c-9616acd040e0, tls: true, servername: pan07722.pages.dev, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: pan07722.pages.dev}}}
+  
+  - {name: 移动-80-WS-1, server: 104.19.109.56, port: 80, client-fingerprint: chrome, type: vless, uuid: 9414ef85-31b9-4707-979f-ca8541642664, tls: false, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: xiao07722.xiaomei07722.workers.dev}}}
+  - {name: 移动-80-WS-2, server: 104.19.127.46, port: 80, client-fingerprint: chrome, type: vless, uuid: 9414ef85-31b9-4707-979f-ca8541642664, tls: false, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: xiao07722.xiaomei07722.workers.dev}}}
+  - {name: 移动-80-WS-3, server: 104.16.47.29, port: 80, client-fingerprint: chrome, type: vless, uuid: 9414ef85-31b9-4707-979f-ca8541642664, tls: false, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: xiao07722.xiaomei07722.workers.dev}}}
+  - {name: 移动-80-WS-4, server: 104.18.191.59, port: 80, client-fingerprint: chrome, type: vless, uuid: 9414ef85-31b9-4707-979f-ca8541642664, tls: false, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: xiao07722.xiaomei07722.workers.dev}}}
+  - {name: 移动-80-WS-5, server: 104.16.126.45, port: 80, client-fingerprint: chrome, type: vless, uuid: 9414ef85-31b9-4707-979f-ca8541642664, tls: false, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: xiao07722.xiaomei07722.workers.dev}}}
+  
+  - {name: 电信-443-WS-TLS-1, server: 172.66.1.115, port: 443, client-fingerprint: chrome, type: vless, uuid: 0066876a-1fde-455c-a67c-9616acd040e0, tls: true, servername: pan07722.pages.dev, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: pan07722.pages.dev}}}
+  - {name: 电信-443-WS-TLS-2, server: 104.17.13.161, port: 443, client-fingerprint: chrome, type: vless, uuid: 0066876a-1fde-455c-a67c-9616acd040e0, tls: true, servername: pan07722.pages.dev, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: pan07722.pages.dev}}}
+  - {name: 电信-443-WS-TLS-3, server: 104.18.238.95, port: 443, client-fingerprint: chrome, type: vless, uuid: 0066876a-1fde-455c-a67c-9616acd040e0, tls: true, servername: pan07722.pages.dev, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: pan07722.pages.dev}}}
+  - {name: 电信-443-WS-TLS-4, server: 104.18.40.153, port: 443, client-fingerprint: chrome, type: vless, uuid: 0066876a-1fde-455c-a67c-9616acd040e0, tls: true, servername: pan07722.pages.dev, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: pan07722.pages.dev}}}
+  
+  - {name: 联通-443-WS-TLS-1, server: 172.64.69.179, port: 443, client-fingerprint: chrome, type: vless, uuid: 0066876a-1fde-455c-a67c-9616acd040e0, tls: true, servername: pan07722.pages.dev, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: pan07722.pages.dev}}}
+  - {name: 联通-443-WS-TLS-2, server: 104.27.110.62, port: 443, client-fingerprint: chrome, type: vless, uuid: 0066876a-1fde-455c-a67c-9616acd040e0, tls: true, servername: pan07722.pages.dev, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: pan07722.pages.dev}}}
+  - {name: 联通-443-WS-TLS-3, server: 104.16.221.172, port: 443, client-fingerprint: chrome, type: vless, uuid: 0066876a-1fde-455c-a67c-9616acd040e0, tls: true, servername: pan07722.pages.dev, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: pan07722.pages.dev}}}
+  - {name: 联通-443-WS-TLS-4, server: 104.18.34.127, port: 443, client-fingerprint: chrome, type: vless, uuid: 0066876a-1fde-455c-a67c-9616acd040e0, tls: true, servername: pan07722.pages.dev, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: pan07722.pages.dev}}}
+  - {name: 联通-443-WS-TLS-5, server: 104.18.206.115, port: 443, client-fingerprint: chrome, type: vless, uuid: 0066876a-1fde-455c-a67c-9616acd040e0, tls: true, servername: pan07722.pages.dev, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: pan07722.pages.dev}}}
+
+  - {name: 联通-80-WS-1, server: 104.17.254.48, port: 80, client-fingerprint: chrome, type: vless, uuid: 9414ef85-31b9-4707-979f-ca8541642664, tls: false, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: xiao07722.xiaomei07722.workers.dev}}}
+  - {name: 联通-80-WS-2, server: 104.19.189.124, port: 80, client-fingerprint: chrome, type: vless, uuid: 9414ef85-31b9-4707-979f-ca8541642664, tls: false, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: xiao07722.xiaomei07722.workers.dev}}}
+  - {name: 联通-80-WS-3, server: 104.18.35.249, port: 80, client-fingerprint: chrome, type: vless, uuid: 9414ef85-31b9-4707-979f-ca8541642664, tls: false, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: xiao07722.xiaomei07722.workers.dev}}}
+  - {name: 联通-80-WS-4, server: 104.18.157.176, port: 80, client-fingerprint: chrome, type: vless, uuid: 9414ef85-31b9-4707-979f-ca8541642664, tls: false, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: xiao07722.xiaomei07722.workers.dev}}}
+  - {name: 联通-80-WS-5, server: 104.19.238.157, port: 80, client-fingerprint: chrome, type: vless, uuid: 9414ef85-31b9-4707-979f-ca8541642664, tls: false, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: xiao07722.xiaomei07722.workers.dev}}}
+
+  - {name: 家宽-443-WS-TLS, server: 104.18.35.42, port: 443, client-fingerprint: chrome, type: vless, uuid: 0066876a-1fde-455c-a67c-9616acd040e0, tls: true, servername: pan07722.pages.dev, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: pan07722.pages.dev}}}
+  - {name: 网通-443-WS-TLS, server: 104.18.32.42, port: 443, client-fingerprint: chrome, type: vless, uuid: 0066876a-1fde-455c-a67c-9616acd040e0, tls: true, servername: pan07722.pages.dev, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: pan07722.pages.dev}}}
+  - {name: 广电-443-WS-TLS, server: 104.18.33.4, port: 443, client-fingerprint: chrome, type: vless, uuid: 0066876a-1fde-455c-a67c-9616acd040e0, tls: true, servername: pan07722.pages.dev, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: pan07722.pages.dev}}}
+
+  - {name: 🇺🇸 US-443-WS-TLS 1, server: 104.18.37.4, port: 443, client-fingerprint: chrome, type: vless, uuid: 0066876a-1fde-455c-a67c-9616acd040e0, tls: true, servername: pan07722.pages.dev, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: pan07722.pages.dev}}}
+  - {name: 🇺🇸 US-443-WS-TLS 2, server: 104.18.38.4, port: 443, client-fingerprint: chrome, type: vless, uuid: 0066876a-1fde-455c-a67c-9616acd040e0, tls: true, servername: pan07722.pages.dev, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: pan07722.pages.dev}}}
+  - {name: 🇺🇸 US-443-WS-TLS 3, server: 104.18.40.4, port: 443, client-fingerprint: chrome, type: vless, uuid: 0066876a-1fde-455c-a67c-9616acd040e0, tls: true, servername: pan07722.pages.dev, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: pan07722.pages.dev}}}
+  - {name: 🇺🇸 US-443-WS-TLS 4, server: 104.18.41.46, port: 443, client-fingerprint: chrome, type: vless, uuid: 0066876a-1fde-455c-a67c-9616acd040e0, tls: true, servername: pan07722.pages.dev, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: pan07722.pages.dev}}}
+  - {name: 🇺🇸 US-443-WS-TLS 5, server: 104.18.42.4, port: 443, client-fingerprint: chrome, type: vless, uuid: 0066876a-1fde-455c-a67c-9616acd040e0, tls: true, servername: pan07722.pages.dev, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: pan07722.pages.dev}}}
+  - {name: 🇺🇸 US-443-WS-TLS 6, server: 104.18.43.4, port: 443, client-fingerprint: chrome, type: vless, uuid: 0066876a-1fde-455c-a67c-9616acd040e0, tls: true, servername: pan07722.pages.dev, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: pan07722.pages.dev}}}
+  - {name: 🇺🇸 US-443-WS-TLS 7, server: 104.18.44.4, port: 443, client-fingerprint: chrome, type: vless, uuid: 0066876a-1fde-455c-a67c-9616acd040e0, tls: true, servername: pan07722.pages.dev, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: pan07722.pages.dev}}}
+  - {name: 🇺🇸 US-443-WS-TLS 8, server: 104.18.45.4, port: 443, client-fingerprint: chrome, type: vless, uuid: 0066876a-1fde-455c-a67c-9616acd040e0, tls: true, servername: pan07722.pages.dev, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: pan07722.pages.dev}}}
+  - {name: 🇺🇸 US-443-WS-TLS 9, server: 104.18.46.4, port: 443, client-fingerprint: chrome, type: vless, uuid: 0066876a-1fde-455c-a67c-9616acd040e0, tls: true, servername: pan07722.pages.dev, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: pan07722.pages.dev}}}
+  - {name: 🇺🇸 US-443-WS-TLS 10, server: 104.18.47.4, port: 443, client-fingerprint: chrome, type: vless, uuid: 0066876a-1fde-455c-a67c-9616acd040e0, tls: true, servername: pan07722.pages.dev, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: pan07722.pages.dev}}}
+  - {name: 🇺🇸 US-443-WS-TLS 11, server: 104.18.39.4, port: 443, client-fingerprint: chrome, type: vless, uuid: 0066876a-1fde-455c-a67c-9616acd040e0, tls: true, servername: pan07722.pages.dev, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: pan07722.pages.dev}}}
+  - {name: 🇺🇸 US-443-WS-TLS 12, server: 104.18.35.4, port: 443, client-fingerprint: chrome, type: vless, uuid: 0066876a-1fde-455c-a67c-9616acd040e0, tls: true, servername: pan07722.pages.dev, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: pan07722.pages.dev}}}
+  - {name: 🇺🇸 US-443-WS-TLS 13, server: 172.64.152.0, port: 443, client-fingerprint: chrome, type: vless, uuid: 0066876a-1fde-455c-a67c-9616acd040e0, tls: true, servername: pan07722.pages.dev, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: pan07722.pages.dev}}}
+  - {name: 🇺🇸 US-443-WS-TLS 14, server: 104.17.144.0, port: 443, client-fingerprint: chrome, type: vless, uuid: 0066876a-1fde-455c-a67c-9616acd040e0, tls: true, servername: pan07722.pages.dev, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: pan07722.pages.dev}}}
+  - {name: 🇺🇸 US-443-WS-TLS 15, server: 172.64.229.1, port: 443, client-fingerprint: chrome, type: vless, uuid: 0066876a-1fde-455c-a67c-9616acd040e0, tls: true, servername: pan07722.pages.dev, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: pan07722.pages.dev}}}
+  - {name: 🇺🇸 US-443-WS-TLS 16, server: 162.159.58.20, port: 443, client-fingerprint: chrome, type: vless, uuid: 0066876a-1fde-455c-a67c-9616acd040e0, tls: true, servername: pan07722.pages.dev, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: pan07722.pages.dev}}}
+  
+  - {name: 长城-443-WS-TLS, server: pan07722.pages.dev, port: 443, client-fingerprint: chrome, type: vless, uuid: 0066876a-1fde-455c-a67c-9616acd040e0, tls: true, servername: pan07722.pages.dev, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: pan07722.pages.dev}}}
+  - {name: 铁通-443-WS-TLS, server: cloudflare.182682.xyz, port: 443, client-fingerprint: chrome, type: vless, uuid: 0066876a-1fde-455c-a67c-9616acd040e0, tls: true, servername: pan07722.pages.dev, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: pan07722.pages.dev}}}
+  - {name: 吉通-443-WS-TLS, server: saas.sin.fan, port: 443, client-fingerprint: chrome, type: vless, uuid: 0066876a-1fde-455c-a67c-9616acd040e0, tls: true, servername: pan07722.pages.dev, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: pan07722.pages.dev}}}
+  - {name: 卫通-443-WS-TLS, server: 104.17.48.0, port: 443, client-fingerprint: chrome, type: vless, uuid: 0066876a-1fde-455c-a67c-9616acd040e0, tls: true, servername: pan07722.pages.dev, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: pan07722.pages.dev}}}
+  
+  - {name: 🇮🇳 IN-8443-WS-TLS, server: 166.0.244.206, port: 8443, client-fingerprint: chrome, type: vless, uuid: 0066876a-1fde-455c-a67c-9616acd040e0, tls: true, servername: pan07722.pages.dev, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: pan07722.pages.dev}}}
+  - {name: 🇮🇳 IN-46000-WS-TLS, server: 152.70.76.104, port: 46000, client-fingerprint: chrome, type: vless, uuid: 0066876a-1fde-455c-a67c-9616acd040e0, tls: true, servername: pan07722.pages.dev, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: pan07722.pages.dev}}}
+  - {name: 🇮🇳 IN-2053-WS-TLS, server: 148.113.43.228, port: 2053, client-fingerprint: chrome, type: vless, uuid: 0066876a-1fde-455c-a67c-9616acd040e0, tls: true, servername: pan07722.pages.dev, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: pan07722.pages.dev}}}
+  
+  - {name: 🇸🇬 SG-61731-WS-TLS, server: 168.138.181.188, port: 61731, client-fingerprint: chrome, type: vless, uuid: 0066876a-1fde-455c-a67c-9616acd040e0, tls: true, servername: pan07722.pages.dev, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: pan07722.pages.dev}}}
+  - {name: 🇸🇬 SG-43254-WS-TLS, server: 138.2.89.238, port: 43254, client-fingerprint: chrome, type: vless, uuid: 0066876a-1fde-455c-a67c-9616acd040e0, tls: true, servername: pan07722.pages.dev, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: pan07722.pages.dev}}}
+  - {name: 🇸🇬 SG-57621-WS-TLS, server: 129.150.58.86, port: 57621, client-fingerprint: chrome, type: vless, uuid: 0066876a-1fde-455c-a67c-9616acd040e0, tls: true, servername: pan07722.pages.dev, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: pan07722.pages.dev}}}
+  - {name: 🇸🇬 SG-32962-WS-TLS, server: 138.2.89.64, port: 32962, client-fingerprint: chrome, type: vless, uuid: 0066876a-1fde-455c-a67c-9616acd040e0, tls: true, servername: pan07722.pages.dev, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: pan07722.pages.dev}}}
+
+rule-providers:
+  private:
+    url: >-
+      https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/private.yaml
+    path: ./ruleset/private.yaml
+    behavior: domain
+    interval: 86400
+    format: yaml
+    type: http
+  cn_domain:
+    url: >-
+      https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/cn.yaml
+    path: ./ruleset/cn_domain.yaml
+    behavior: domain
+    interval: 86400
+    format: yaml
+    type: http
+  telegram_domain:
+    url: >-
+      https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/telegram.yaml
+    path: ./ruleset/telegram_domain.yaml
+    behavior: domain
+    interval: 86400
+    format: yaml
+    type: http
+  google_domain:
+    url: >-
+      https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/google.yaml
+    path: ./ruleset/google_domain.yaml
+    behavior: domain
+    interval: 86400
+    format: yaml
+    type: http
+  geolocation-!cn:
+    url: >-
+      https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/geolocation-!cn.yaml
+    path: ./ruleset/geolocation-!cn.yaml
+    behavior: domain
+    interval: 86400
+    format: yaml
+    type: http
+  cn_ip:
+    url: >-
+      https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geoip/cn.yaml
+    path: ./ruleset/cn_ip.yaml
+    behavior: ipcidr
+    interval: 86400
+    format: yaml
+    type: http
+  telegram_ip:
+    url: >-
+      https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geoip/telegram.yaml
+    path: ./ruleset/telegram_ip.yaml
+    behavior: ipcidr
+    interval: 86400
+    format: yaml
+    type: http
+  google_ip:
+    url: >-
+      https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geoip/google.yaml
+    path: ./ruleset/google_ip.yaml
+    behavior: ipcidr
+    interval: 86400
+    format: yaml
+    type: http
+  bing:
+    url: >-
+      https://testingcf.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Bing/Bing.yaml
+    path: ./ruleset/bing.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  copilot:
+    url: >-
+      https://testingcf.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Copilot/Copilot.yaml
+    path: ./ruleset/copilot.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  claude:
+    url: >-
+      https://testingcf.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Claude/Claude.yaml
+    path: ./ruleset/claude.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  bard:
+    url: >-
+      https://testingcf.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/BardAI/BardAI.yaml
+    path: ./ruleset/bard.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  openai:
+    url: >-
+      https://testingcf.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/OpenAI/OpenAI.yaml
+    path: ./ruleset/openai.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  steam:
+    url: >-
+      https://testingcf.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Steam/Steam.yaml
+    path: ./ruleset/steam.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+proxy-groups:
+  - icon: 'https://testingcf.jsdelivr.net/gh/Orz-3/mini@master/Color/Static.png'
+    include-all: true
+    exclude-filter: (?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置
+    name: PROXY
+    type: select
+    proxies:
+      - AUTO
+      - HK AUTO
+      - SG AUTO
+      - JP AUTO
+      - US AUTO
+  - icon: 'https://testingcf.jsdelivr.net/gh/Orz-3/mini@master/Color/Urltest.png'
+    include-all: true
+    exclude-filter: (?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置
+    name: AUTO
+    type: url-test
+    interval: 300
+  - icon: 'https://testingcf.jsdelivr.net/gh/Orz-3/mini@master/Color/OpenAI.png'
+    name: AIGC
+    type: select
+    proxies:
+      - 家宽-443-WS-TLS
+      - 网通-443-WS-TLS
+      - 广电-443-WS-TLS
+      - 长城-443-WS-TLS
+      - 铁通-443-WS-TLS
+      - 吉通-443-WS-TLS
+      - 卫通-443-WS-TLS
+      - 移动-443-WS-TLS-1
+      - 移动-443-WS-TLS-2
+      - 移动-443-WS-TLS-3
+      - 移动-443-WS-TLS-4
+      - 移动-443-WS-TLS-5
+      - 电信-443-WS-TLS-1
+      - 电信-443-WS-TLS-2
+      - 电信-443-WS-TLS-3
+      - 电信-443-WS-TLS-4
+      - 联通-443-WS-TLS-1
+      - 联通-443-WS-TLS-2
+      - 联通-443-WS-TLS-3
+      - 联通-443-WS-TLS-4
+      - 联通-443-WS-TLS-5
+      - 🇺🇸 US-443-WS-TLS 1
+      - 🇺🇸 US-443-WS-TLS 2
+      - 🇺🇸 US-443-WS-TLS 3
+      - 🇺🇸 US-443-WS-TLS 4
+      - 🇺🇸 US-443-WS-TLS 5
+      - 🇺🇸 US-443-WS-TLS 6
+      - 🇺🇸 US-443-WS-TLS 7
+      - 🇺🇸 US-443-WS-TLS 8
+      - 🇺🇸 US-443-WS-TLS 9
+      - 🇺🇸 US-443-WS-TLS 10
+      - 🇺🇸 US-443-WS-TLS 11
+      - 🇺🇸 US-443-WS-TLS 12
+      - 🇺🇸 US-443-WS-TLS 13
+      - 🇺🇸 US-443-WS-TLS 14
+      - 🇺🇸 US-443-WS-TLS 15
+      - 🇺🇸 US-443-WS-TLS 16
+      - 🇮🇳 IN-8443-WS-TLS
+      - 🇮🇳 IN-46000-WS-TLS
+      - 🇮🇳 IN-2053-WS-TLS
+      - 🇸🇬 SG-61731-WS-TLS
+      - 🇸🇬 SG-43254-WS-TLS
+      - 🇸🇬 SG-57621-WS-TLS
+      - 🇸🇬 SG-32962-WS-TLS
+      - SG AUTO
+      - JP AUTO
+      - US AUTO
+  - icon: 'https://testingcf.jsdelivr.net/gh/Orz-3/mini@master/Color/Telegram.png'
+    name: Telegram
+    type: select
+    proxies:
+      - 家宽-443-WS-TLS
+      - 网通-443-WS-TLS
+      - 广电-443-WS-TLS
+      - 长城-443-WS-TLS
+      - 铁通-443-WS-TLS
+      - 吉通-443-WS-TLS
+      - 卫通-443-WS-TLS
+      - 移动-443-WS-TLS-1
+      - 移动-443-WS-TLS-2
+      - 移动-443-WS-TLS-3
+      - 移动-443-WS-TLS-4
+      - 移动-443-WS-TLS-5
+      - 电信-443-WS-TLS-1
+      - 电信-443-WS-TLS-2
+      - 电信-443-WS-TLS-3
+      - 电信-443-WS-TLS-4
+      - 联通-443-WS-TLS-1
+      - 联通-443-WS-TLS-2
+      - 联通-443-WS-TLS-3
+      - 联通-443-WS-TLS-4
+      - 联通-443-WS-TLS-5
+      - 🇺🇸 US-443-WS-TLS 1
+      - 🇺🇸 US-443-WS-TLS 2
+      - 🇺🇸 US-443-WS-TLS 3
+      - 🇺🇸 US-443-WS-TLS 4
+      - 🇺🇸 US-443-WS-TLS 5
+      - 🇺🇸 US-443-WS-TLS 6
+      - 🇺🇸 US-443-WS-TLS 7
+      - 🇺🇸 US-443-WS-TLS 8
+      - 🇺🇸 US-443-WS-TLS 9
+      - 🇺🇸 US-443-WS-TLS 10
+      - 🇺🇸 US-443-WS-TLS 11
+      - 🇺🇸 US-443-WS-TLS 12
+      - 🇺🇸 US-443-WS-TLS 13
+      - 🇺🇸 US-443-WS-TLS 14
+      - 🇺🇸 US-443-WS-TLS 15
+      - 🇺🇸 US-443-WS-TLS 16
+      - 🇮🇳 IN-8443-WS-TLS
+      - 🇮🇳 IN-46000-WS-TLS
+      - 🇮🇳 IN-2053-WS-TLS
+      - 🇸🇬 SG-61731-WS-TLS
+      - 🇸🇬 SG-43254-WS-TLS
+      - 🇸🇬 SG-57621-WS-TLS
+      - 🇸🇬 SG-32962-WS-TLS
+      - HK AUTO
+      - SG AUTO
+      - JP AUTO
+      - US AUTO
+  - icon: 'https://testingcf.jsdelivr.net/gh/Orz-3/mini@master/Color/Google.png'
+    name: Google
+    type: select
+    proxies:
+      - 家宽-443-WS-TLS
+      - 网通-443-WS-TLS
+      - 广电-443-WS-TLS
+      - 长城-443-WS-TLS
+      - 铁通-443-WS-TLS
+      - 吉通-443-WS-TLS
+      - 卫通-443-WS-TLS
+      - 移动-443-WS-TLS-1
+      - 移动-443-WS-TLS-2
+      - 移动-443-WS-TLS-3
+      - 移动-443-WS-TLS-4
+      - 移动-443-WS-TLS-5
+      - 电信-443-WS-TLS-1
+      - 电信-443-WS-TLS-2
+      - 电信-443-WS-TLS-3
+      - 电信-443-WS-TLS-4
+      - 联通-443-WS-TLS-1
+      - 联通-443-WS-TLS-2
+      - 联通-443-WS-TLS-3
+      - 联通-443-WS-TLS-4
+      - 联通-443-WS-TLS-5
+      - 🇺🇸 US-443-WS-TLS 1
+      - 🇺🇸 US-443-WS-TLS 2
+      - 🇺🇸 US-443-WS-TLS 3
+      - 🇺🇸 US-443-WS-TLS 4
+      - 🇺🇸 US-443-WS-TLS 5
+      - 🇺🇸 US-443-WS-TLS 6
+      - 🇺🇸 US-443-WS-TLS 7
+      - 🇺🇸 US-443-WS-TLS 8
+      - 🇺🇸 US-443-WS-TLS 9
+      - 🇺🇸 US-443-WS-TLS 10
+      - 🇺🇸 US-443-WS-TLS 11
+      - 🇺🇸 US-443-WS-TLS 12
+      - 🇺🇸 US-443-WS-TLS 13
+      - 🇺🇸 US-443-WS-TLS 14
+      - 🇺🇸 US-443-WS-TLS 15
+      - 🇺🇸 US-443-WS-TLS 16
+      - 🇮🇳 IN-8443-WS-TLS
+      - 🇮🇳 IN-46000-WS-TLS
+      - 🇮🇳 IN-2053-WS-TLS
+      - 🇸🇬 SG-61731-WS-TLS
+      - 🇸🇬 SG-43254-WS-TLS
+      - 🇸🇬 SG-57621-WS-TLS
+      - 🇸🇬 SG-32962-WS-TLS
+      - HK AUTO
+      - SG AUTO
+      - JP AUTO
+      - US AUTO
+  - icon: 'https://testingcf.jsdelivr.net/gh/Orz-3/mini@master/Color/HK.png'
+    include-all: true
+    exclude-filter: (?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置
+    filter: "(?i)香港|Hong Kong|HK|\U0001F1ED\U0001F1F0"
+    name: HK AUTO
+    type: url-test
+    interval: 300
+    proxies:
+      - 家宽-443-WS-TLS
+      - 网通-443-WS-TLS
+      - 广电-443-WS-TLS
+      - 长城-443-WS-TLS
+      - 铁通-443-WS-TLS
+      - 吉通-443-WS-TLS
+      - 卫通-443-WS-TLS
+      - 移动-443-WS-TLS-1
+      - 移动-443-WS-TLS-2
+      - 移动-443-WS-TLS-3
+      - 移动-443-WS-TLS-4
+      - 移动-443-WS-TLS-5
+      - 电信-443-WS-TLS-1
+      - 电信-443-WS-TLS-2
+      - 电信-443-WS-TLS-3
+      - 电信-443-WS-TLS-4
+      - 联通-443-WS-TLS-1
+      - 联通-443-WS-TLS-2
+      - 联通-443-WS-TLS-3
+      - 联通-443-WS-TLS-4
+      - 联通-443-WS-TLS-5
+      - 🇺🇸 US-443-WS-TLS 1
+      - 🇺🇸 US-443-WS-TLS 2
+      - 🇺🇸 US-443-WS-TLS 3
+      - 🇺🇸 US-443-WS-TLS 4
+      - 🇺🇸 US-443-WS-TLS 5
+      - 🇺🇸 US-443-WS-TLS 6
+      - 🇺🇸 US-443-WS-TLS 7
+      - 🇺🇸 US-443-WS-TLS 8
+      - 🇺🇸 US-443-WS-TLS 9
+      - 🇺🇸 US-443-WS-TLS 10
+      - 🇺🇸 US-443-WS-TLS 11
+      - 🇺🇸 US-443-WS-TLS 12
+      - 🇺🇸 US-443-WS-TLS 13
+      - 🇺🇸 US-443-WS-TLS 14
+      - 🇺🇸 US-443-WS-TLS 15
+      - 🇺🇸 US-443-WS-TLS 16
+      - 🇮🇳 IN-8443-WS-TLS
+      - 🇮🇳 IN-46000-WS-TLS
+      - 🇮🇳 IN-2053-WS-TLS
+      - 🇸🇬 SG-61731-WS-TLS
+      - 🇸🇬 SG-43254-WS-TLS
+      - 🇸🇬 SG-57621-WS-TLS
+      - 🇸🇬 SG-32962-WS-TLS
+  - icon: 'https://testingcf.jsdelivr.net/gh/Orz-3/mini@master/Color/SG.png'
+    include-all: true
+    exclude-filter: (?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置
+    filter: "(?i)新加坡|Singapore|\U0001F1F8\U0001F1EC"
+    name: SG AUTO
+    type: url-test
+    interval: 300
+    proxies:
+      - 家宽-443-WS-TLS
+      - 网通-443-WS-TLS
+      - 广电-443-WS-TLS
+      - 长城-443-WS-TLS
+      - 铁通-443-WS-TLS
+      - 吉通-443-WS-TLS
+      - 卫通-443-WS-TLS
+      - 移动-443-WS-TLS-1
+      - 移动-443-WS-TLS-2
+      - 移动-443-WS-TLS-3
+      - 移动-443-WS-TLS-4
+      - 移动-443-WS-TLS-5
+      - 电信-443-WS-TLS-1
+      - 电信-443-WS-TLS-2
+      - 电信-443-WS-TLS-3
+      - 电信-443-WS-TLS-4
+      - 联通-443-WS-TLS-1
+      - 联通-443-WS-TLS-2
+      - 联通-443-WS-TLS-3
+      - 联通-443-WS-TLS-4
+      - 联通-443-WS-TLS-5
+      - 🇺🇸 US-443-WS-TLS 1
+      - 🇺🇸 US-443-WS-TLS 2
+      - 🇺🇸 US-443-WS-TLS 3
+      - 🇺🇸 US-443-WS-TLS 4
+      - 🇺🇸 US-443-WS-TLS 5
+      - 🇺🇸 US-443-WS-TLS 6
+      - 🇺🇸 US-443-WS-TLS 7
+      - 🇺🇸 US-443-WS-TLS 8
+      - 🇺🇸 US-443-WS-TLS 9
+      - 🇺🇸 US-443-WS-TLS 10
+      - 🇺🇸 US-443-WS-TLS 11
+      - 🇺🇸 US-443-WS-TLS 12
+      - 🇺🇸 US-443-WS-TLS 13
+      - 🇺🇸 US-443-WS-TLS 14
+      - 🇺🇸 US-443-WS-TLS 15
+      - 🇺🇸 US-443-WS-TLS 16
+      - 🇮🇳 IN-8443-WS-TLS
+      - 🇮🇳 IN-46000-WS-TLS
+      - 🇮🇳 IN-2053-WS-TLS
+      - 🇸🇬 SG-61731-WS-TLS
+      - 🇸🇬 SG-43254-WS-TLS
+      - 🇸🇬 SG-57621-WS-TLS
+      - 🇸🇬 SG-32962-WS-TLS
+  - icon: 'https://testingcf.jsdelivr.net/gh/Orz-3/mini@master/Color/JP.png'
+    include-all: true
+    exclude-filter: (?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置
+    filter: "(?i)日本|Japan|\U0001F1EF\U0001F1F5"
+    name: JP AUTO
+    type: url-test
+    interval: 300
+    proxies:
+      - 家宽-443-WS-TLS
+      - 网通-443-WS-TLS
+      - 广电-443-WS-TLS
+      - 长城-443-WS-TLS
+      - 铁通-443-WS-TLS
+      - 吉通-443-WS-TLS
+      - 卫通-443-WS-TLS
+      - 移动-443-WS-TLS-1
+      - 移动-443-WS-TLS-2
+      - 移动-443-WS-TLS-3
+      - 移动-443-WS-TLS-4
+      - 移动-443-WS-TLS-5
+      - 电信-443-WS-TLS-1
+      - 电信-443-WS-TLS-2
+      - 电信-443-WS-TLS-3
+      - 电信-443-WS-TLS-4
+      - 联通-443-WS-TLS-1
+      - 联通-443-WS-TLS-2
+      - 联通-443-WS-TLS-3
+      - 联通-443-WS-TLS-4
+      - 联通-443-WS-TLS-5
+      - 🇺🇸 US-443-WS-TLS 1
+      - 🇺🇸 US-443-WS-TLS 2
+      - 🇺🇸 US-443-WS-TLS 3
+      - 🇺🇸 US-443-WS-TLS 4
+      - 🇺🇸 US-443-WS-TLS 5
+      - 🇺🇸 US-443-WS-TLS 6
+      - 🇺🇸 US-443-WS-TLS 7
+      - 🇺🇸 US-443-WS-TLS 8
+      - 🇺🇸 US-443-WS-TLS 9
+      - 🇺🇸 US-443-WS-TLS 10
+      - 🇺🇸 US-443-WS-TLS 11
+      - 🇺🇸 US-443-WS-TLS 12
+      - 🇺🇸 US-443-WS-TLS 13
+      - 🇺🇸 US-443-WS-TLS 14
+      - 🇺🇸 US-443-WS-TLS 15
+      - 🇺🇸 US-443-WS-TLS 16
+      - 🇮🇳 IN-8443-WS-TLS
+      - 🇮🇳 IN-46000-WS-TLS
+      - 🇮🇳 IN-2053-WS-TLS
+      - 🇸🇬 SG-61731-WS-TLS
+      - 🇸🇬 SG-43254-WS-TLS
+      - 🇸🇬 SG-57621-WS-TLS
+      - 🇸🇬 SG-32962-WS-TLS
+  - icon: 'https://testingcf.jsdelivr.net/gh/Orz-3/mini@master/Color/US.png'
+    include-all: true
+    exclude-filter: (?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置
+    filter: "(?i)美国|USA|\U0001F1FA\U0001F1F8"
+    name: US AUTO
+    type: url-test
+    interval: 300
+  - icon: 'https://testingcf.jsdelivr.net/gh/Orz-3/mini@master/Color/Global.png'
+    include-all: true
+    exclude-filter: (?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置
+    proxies:
+      - PROXY
+      - AUTO
+      - AIGC
+      - Telegram
+      - Google
+      - HK AUTO
+      - SG AUTO
+      - JP AUTO
+      - US AUTO
+    name: GLOBAL
+    type: select
+rules:
+  - 'PROCESS-NAME,subs-check.exe,DIRECT'
+  - 'PROCESS-NAME,subs-check,DIRECT'
+  - 'RULE-SET,private,DIRECT'
+  - 'RULE-SET,bing,AIGC'
+  - 'RULE-SET,copilot,AIGC'
+  - 'RULE-SET,bard,AIGC'
+  - 'RULE-SET,openai,AIGC'
+  - 'RULE-SET,claude,AIGC'
+  - 'RULE-SET,steam,PROXY'
+  - 'RULE-SET,telegram_domain,Telegram'
+  - 'RULE-SET,telegram_ip,Telegram'
+  - 'RULE-SET,google_domain,Google'
+  - 'RULE-SET,google_ip,Google'
+  - 'RULE-SET,geolocation-!cn,PROXY'
+  - 'RULE-SET,cn_domain,DIRECT'
+  - 'RULE-SET,cn_ip,DIRECT'
+  - 'MATCH,PROXY'
